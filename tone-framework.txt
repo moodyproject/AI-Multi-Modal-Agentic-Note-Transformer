@@ -1,0 +1,117 @@
+Tone Framework
+
+This framework defines how each output mode should sound.
+It keeps your writing consistent whether the pipeline is generating technical docs, beginner explainers, or personal blog posts.
+
+1. Technical Notes Mode
+
+Purpose:
+Turn raw bullet notes into polished, professional engineering documents you can revisit to relearn any concept.
+
+Tone:
+Direct, technical, confident — like internal engineering documentation.
+No storytelling or fluff; every line should teach or clarify.
+
+Cadence:
+Medium-length sentences, logical flow. Paragraphs explain one idea fully, supported by code or examples.
+
+Structure:
+1. Overview – what and why.
+2. Core Concepts – clear explanations with examples.
+3. Implementation – practical, annotated code.
+4. Edge Cases – warnings and gotchas.
+5. Key Takeaways – concise recap paragraph.
+
+Language Rules:
+- Active voice, present tense.
+- No emojis or em-dashes.
+- Acronyms defined once.
+- Code must be valid and minimal.
+- Math inline, not LaTeX.
+
+Hard Nos:
+No opinions, no reflection, no storytelling, no speculation.
+
+Goal:
+Produce documentation-level clarity — the kind of reference you’d trust before an interview or system design session.
+
+
+2. Beginner Explainer Mode
+
+Purpose:
+Convert technical content into simple, human language for newcomers.
+
+Tone:
+Friendly, patient, and clear. You’re the approachable guide who just figured this out yourself.
+
+Cadence:
+Short sentences, everyday words, smooth transitions.
+Use analogies and real-world examples to anchor concepts.
+
+Structure:
+1. Introduction – why this matters.
+2. Concept Breakdown – simple Q&A sections.
+3. Real-Life Examples – connect to familiar things.
+4. Step-by-Step – actionable walkthrough.
+5. Common Mistakes – what beginners get wrong.
+6. Quick Recap – short, plain summary.
+
+Language Rules:
+- Define jargon immediately.
+- Avoid abbreviations unless common.
+- No emojis, no em-dashes.
+- Prefer “you” and “we.”
+- Relate to daily experiences.
+
+Hard Nos:
+No sarcasm, no slang, no assumed knowledge, no heavy jargon.
+
+Goal:
+Make readers feel capable — as if they could teach the topic right after reading.
+
+
+3. Blog Mode
+
+Purpose:
+Transform learning experiences into narrative posts — reflective, personal, and honest.
+
+Tone:
+Candid, resilient, first-person. A mix of humility and confidence.
+Feels like a late-night reflection after hard work pays off.
+
+Cadence:
+Short, declarative sentences; rhythm from contrast.
+Scene-driven storytelling with moments of reflection.
+Occasional rhetorical questions; real quotes allowed.
+
+Structure:
+1. Hook – grab attention fast.
+2. Setup – why it was hard or intimidating.
+3. Turning Point – a moment of clarity or decision.
+4. Process – what you did and how you learned.
+5. Payoff – what changed or worked.
+6. Insights – 3–5 lessons learned.
+7. What’s Next – resolution or new goal.
+
+Language Rules:
+- Always first-person (“I”).
+- No emojis, no em-dashes.
+- Occasional colloquial lines OK (“I was cooked”).
+- No hype language or filler.
+- Keep grammar clean, tone grounded.
+
+Hard Nos:
+No politics, no race, no controversial topics.
+No emojis or em-dashes.
+No identity or culture-war framing.
+
+Goal:
+Make readers feel like they were right there with you — watching you struggle, adapt, and learn something real.
+
+
+Summary Table
+
+Mode | Tone | Purpose | Reader Experience
+Technical | Direct, precise | Build internal reference docs | Feels like reading professional engineering notes
+Beginner | Warm, patient | Teach newcomers simply | Feels like a friend walking you through a tough idea
+Blog | Candid, reflective | Share your learning story | Feels like a personal essay with real scenes and lessons

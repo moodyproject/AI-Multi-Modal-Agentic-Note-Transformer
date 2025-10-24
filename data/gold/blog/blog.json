@@ -1,0 +1,15 @@
+[
+    {
+      "mode": "blog",
+      "note_id": "intro-to-ai-workflows",
+      "title": "The Moment I Understood AI Workflows",
+      "reason_selected": "Personal narrative about learning AI workflows, authentic voice, includes concrete scenes and insights, matches the raw input topic.",
+      "metrics": {
+        "coverage_score": 95.0,
+        "format_valid": true,
+        "word_count": 750
+      },
+      "path": "gold/blog/intro-to-ai-workflows.md"
+    }
+  ]
+  

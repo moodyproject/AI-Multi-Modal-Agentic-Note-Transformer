@@ -1,0 +1,15 @@
+[
+    {
+      "mode": "explainer",
+      "note_id": "intro-to-ai-workflows",
+      "title": "What Are AI Workflows?",
+      "reason_selected": "Explains full system evolution, approachable tone, balanced examples, and technical accuracy, matches the raw input topic.",
+      "metrics": {
+        "coverage_score": 95.0,
+        "format_valid": true,
+        "word_count": 850
+      },
+      "path": "gold/explainer/intro-to-ai-workflows.md"
+    }
+  ]
+  

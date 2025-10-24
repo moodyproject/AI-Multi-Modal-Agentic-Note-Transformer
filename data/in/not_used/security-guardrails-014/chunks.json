@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "security-guardrails-014_block_0"
+    ],
+    "text": "# Security Guardrails\n\n- Why AI needs guardrails more than anything\n    - AI systems can cause real harm at scale\n    - One compromised model can affect millions of users\n    - The stakes are higher than traditional software\n    - Security isn't optional - it's existential\n\n- The attack surface of modern AI\n    - Prompt injection: Users tricking models into breaking rules\n    - Data poisoning: Corrupting training data\n    - Model inversion: Extracting private training data\n    - Adversarial examples: Fooling models with tiny perturbations\n        - AI is vulnerable in ways traditional software isn't",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_1"
+    ],
+    "text": "- Defense in depth for AI systems\n    - Input validation and sanitization\n    - Output filtering and moderation\n    - Rate limiting and abuse detection\n    - Human oversight and review processes\n        - Multiple layers because single points of failure are catastrophic\n\n- Content safety and moderation\n    - Toxic content detection and blocking\n    - Hate speech and harassment prevention\n    - Misinformation and deepfake detection\n    - Child safety and exploitation prevention\n        - The internet's worst impulses amplified by AI",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_2"
+    ],
+    "text": "- Privacy and data protection\n    - Differential privacy in training data\n    - Federated learning to keep data local\n    - Data minimization and purpose limitation\n    - Right to be forgotten and data deletion\n        - GDPR and privacy laws are just the beginning\n\n- Model safety alignment\n    - Constitutional AI and value alignment\n    - Reward modeling from human feedback\n    - Red teaming and adversarial testing\n    - Safety fine-tuning and reinforcement learning\n        - Making sure AI behaves according to human values",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_3"
+    ],
+    "text": "- Infrastructure security\n    - Secure model storage and versioning\n    - Access controls and authentication\n    - Encryption of data in transit and at rest\n    - Regular security audits and penetration testing\n        - Traditional cybersecurity applied to AI systems\n\n- Monitoring and incident response\n    - Real-time anomaly detection\n    - Automated alerting and escalation\n    - Incident response playbooks\n    - Post-mortem analysis and improvement\n        - Learning from security incidents before they become crises",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_4"
+    ],
+    "text": "- Regulatory compliance\n    - GDPR, CCPA, and emerging AI regulations\n    - Industry-specific standards (healthcare, finance)\n    - Export controls and geographic restrictions\n    - Transparency and explainability requirements\n        - The legal landscape is evolving rapidly\n\n- Ethical considerations\n    - Bias and fairness in AI outputs\n    - Transparency and explainability\n    - Accountability for AI decisions\n    - Social impact assessments\n        - Security includes protecting society from AI's downsides",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_5"
+    ],
+    "text": "- My security horror stories\n    - Built a chatbot that users jailbroke in minutes\n    - Deployed a model that leaked private training data\n    - Had rate limits bypassed by distributed attacks\n    - Discovered bias in production that affected real users\n        - These weren't theoretical - they were real business risks\n\n- Building security culture\n    - Security reviews for all AI projects\n    - Regular security training and awareness\n    - Bug bounty programs for AI systems\n    - Open disclosure of security issues\n        - Making security everyone's responsibility",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_6"
+    ],
+    "text": "- Red teaming methodologies\n    - Attempting prompt injections and jailbreaks\n    - Testing adversarial examples\n    - Simulating data poisoning attacks\n    - Stress testing rate limits and DoS attacks\n        - Finding weaknesses before attackers do\n\n- Zero-trust architecture for AI\n    - Never trust, always verify\n    - Micro-segmentation of AI components\n    - Continuous authentication and authorization\n    - Least privilege access everywhere\n        - Assuming compromise from day one",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_7"
+    ],
+    "text": "- Supply chain security\n    - Verifying third-party models and datasets\n    - Container and dependency scanning\n    - Software bill of materials\n    - Open source security audits\n        - Your supply chain is only as secure as its weakest link\n\n- Incident response for AI systems\n    - Rapid model rollback capabilities\n    - Traffic diversion and circuit breakers\n    - Communication plans for stakeholders\n    - Forensic analysis and evidence collection\n        - Being prepared for the inevitable breach",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_8"
+    ],
+    "text": "- The economics of AI security\n    - Security costs money but breaches cost more\n    - Investing in prevention vs dealing with consequences\n    - Insurance for AI systems\n    - Regulatory fines and reputational damage\n        - Security is a business imperative\n\n- Future threats and defenses\n    - AI-powered attacks (automated exploitation)\n    - Deepfake detection arms race\n    - Quantum computing threats to encryption\n    - Autonomous AI systems defending themselves\n        - The security landscape keeps evolving",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_9"
+    ],
+    "text": "- My security philosophy\n    - Security by design, not bolt-on\n    - Assume good intentions, prepare for bad actors\n    - Transparency builds trust\n    - Continuous improvement over perfection\n        - Security is a journey, not a destination\n\n- Building secure AI products\n    - Start with threat modeling\n    - Implement security throughout development\n    - Test security rigorously\n    - Monitor and respond continuously\n        - Security is everyone's job",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "security-guardrails-014_block_10"
+    ],
+    "text": "- The balance between security and utility\n    - Too much security kills usability\n    - Too little security creates unacceptable risk\n    - Finding the sweet spot through iteration\n    - User education and expectations management\n        - Security should enhance, not hinder, user experience\n\n- Global cooperation on AI security\n    - International standards and frameworks\n    - Information sharing between organizations\n    - Collaborative defense against common threats\n    - Open research on AI security\n        - Some threats are too big for individual companies\n\n- Final thoughts on AI guardrails\n    - AI security is hard but necessary\n    - We're still learning how to secure these systems\n    - The cost of failure is too high to ignore\n    - Building secure AI is building trustworthy AI\n        - The future depends on getting this right",
+    "type": "text"
+  }
+]

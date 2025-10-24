@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_0"
+    ],
+    "text": "# Control Logic Made Easy\n\n- What is control logic?\n    - The part of your code that makes decisions and controls program flow\n    - If-then-else statements, loops, switches, state machines\n    - The \"brain\" of your application that determines what happens next\n    - Often the most complex and error-prone part of software",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_1"
+    ],
+    "text": "- Why is control logic hard?\n    - Complex business rules that change frequently\n    - Edge cases and exception handling\n    - Maintaining state across different operations\n    - Race conditions in concurrent systems\n    - Testing all possible paths and combinations\n    - Code becomes spaghetti-like with too many nested conditions\n\n- The goal: Make control logic simple and maintainable\n    - Separate decision logic from action logic\n    - Use patterns that are easy to understand and test\n    - Make changes without breaking existing functionality\n    - Write code that tells a story, not a puzzle",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_2"
+    ],
+    "text": "- Pattern 1: State Machines\n    - **What are state machines?**\n        - Models that define states and transitions between them\n        - Current state determines what actions are possible\n        - Events trigger transitions to new states\n        - Prevents invalid state combinations\n    - **Why they make control logic easier**\n        - Clear visualization of all possible states\n        - Impossible states are explicitly forbidden\n        - Easy to add new states and transitions\n        - Great for modeling real-world processes\n    - **Simple state machine example**\n        - States: Draft, Review, Approved, Published\n        - Events: Submit, Approve, Reject, Publish\n        - Each state knows what transitions are allowed\n    - **Implementation approaches**\n        - Switch statements (simple but rigid)\n        - State pattern (object-oriented)\n        - State machine libraries (flexible and powerful)",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_3"
+    ],
+    "text": "- Pattern 2: Decision Tables\n    - **What are decision tables?**\n        - Tables that map conditions to actions\n        - Rows = conditions, columns = possible values\n        - Cells contain the resulting actions\n        - Like a truth table for business logic\n    - **When to use them**\n        - Multiple conditions that affect the outcome\n        - Business rules that change frequently\n        - Need to document and verify logic\n        - Complex if-else chains become unmanageable\n    - **Example: User access control**\n        - Conditions: User role, Resource type, Time of day\n        - Actions: Allow, Deny, Require approval, Log access\n        - Table shows all combinations clearly\n    - **Benefits**\n        - Easy to read and understand\n        - Simple to modify (just change table values)\n        - Can be externalized to config files\n        - Great for non-programmers to review",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_4"
+    ],
+    "text": "- Pattern 3: Rule Engines\n    - **What are rule engines?**\n        - Systems that evaluate rules against data\n        - Rules are separate from the code that uses them\n        - Can be updated without redeploying code\n        - Forward chaining vs backward chaining\n    - **How they simplify control logic**\n        - Business rules become data, not code\n        - Rules can be written by business analysts\n        - Easy to add/modify/delete rules\n        - Audit trail of rule evaluation\n    - **Real-world applications**\n        - Fraud detection systems\n        - Insurance underwriting\n        - Dynamic pricing engines\n        - Compliance checking\n    - **Popular rule engines**\n        - Drools (Java)\n        - Easy Rules (Java)\n        - NRules (.NET)\n        - Custom implementations",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_5"
+    ],
+    "text": "- Pattern 4: Event-Driven Architecture\n    - **What is event-driven programming?**\n        - Systems react to events rather than following linear flow\n        - Decoupled components communicate via events\n        - Asynchronous processing of events\n        - Loose coupling between producers and consumers\n    - **Why it simplifies control logic**\n        - No central controller making all decisions\n        - Components focus on single responsibilities\n        - Easy to add new event handlers\n        - Natural way to handle complex workflows\n    - **Event types**\n        - Domain events (business happenings)\n        - System events (technical occurrences)\n        - User events (UI interactions)\n        - Integration events (cross-system communication)\n    - **Implementation patterns**\n        - Observer pattern\n        - Event sourcing\n        - CQRS (Command Query Responsibility Segregation)\n        - Message queues and pub/sub systems",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_6"
+    ],
+    "text": "- Pattern 5: Strategy Pattern for Decisions\n    - **What is the strategy pattern?**\n        - Encapsulate different algorithms/strategies\n        - Select strategy at runtime based on context\n        - Client code doesn't know which strategy is used\n        - Easy to add new strategies without changing client\n    - **Control logic applications**\n        - Different validation strategies\n        - Various sorting or filtering approaches\n        - Multiple calculation methods\n        - Alternative processing pipelines\n    - **Example: Payment processing**\n        - Strategies: CreditCard, PayPal, BankTransfer, Crypto\n        - Each implements same interface\n        - Context selects appropriate strategy\n        - Easy to add new payment methods\n    - **Benefits for control logic**\n        - Separation of concerns\n        - Open/closed principle\n        - Testable individual strategies\n        - Runtime flexibility\n\n- Functional Programming Approaches\n    - **Declarative vs imperative**\n        - Imperative: Tell computer how to do something\n        - Declarative: Tell computer what you want\n        - Control logic becomes data transformations\n        - Focus on composing functions\n    - **Key concepts**\n        - Pure functions (no side effects)\n        - Immutability (data doesn't change)\n        - Higher-order functions (functions as parameters)\n        - Function composition\n    - **Control flow with functions**\n        - Map/filter/reduce instead of loops\n        - Pattern matching instead of if-else chains\n        - Recursion for complex flows\n        - Monads for handling optional/complex states\n    - **Languages and frameworks**\n        - Functional languages: Haskell, Clojure, Elm\n        - Functional features in mainstream: JavaScript, Python, Java\n        - Libraries: RxJS, Lodash, Ramda",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_7"
+    ],
+    "text": "- Configuration-Driven Control Logic\n    - **Externalizing control logic**\n        - Move decision logic to configuration files\n        - JSON, YAML, or domain-specific languages\n        - Hot-reloadable without code changes\n        - Version control for logic changes\n    - **Examples**\n        - Workflow definitions in JSON\n        - Business rules in YAML\n        - State machine definitions\n        - Routing configurations\n    - **Benefits**\n        - Non-programmers can modify logic\n        - A/B testing different approaches\n        - Easy rollbacks\n        - Audit trails\n    - **Challenges**\n        - Configuration syntax errors\n        - Validation of config files\n        - Performance considerations\n        - Debugging complex configurations\n\n- Testing Control Logic\n    - **Why testing is crucial**\n        - Control logic has many edge cases\n        - Small changes can break many scenarios\n        - Business-critical decisions need verification\n        - Regression testing prevents breaking changes\n    - **Testing strategies**\n        - Unit tests for individual decisions\n        - Integration tests for end-to-end flows\n        - Property-based testing (generate test cases)\n        - Model-based testing (test from state machines)\n    - **Tools and techniques**\n        - Test coverage tools\n        - Mutation testing\n        - Fuzzing for input validation\n        - Contract testing for APIs\n    - **Best practices**\n        - Test both positive and negative cases\n        - Test boundary conditions\n        - Use realistic test data\n        - Automate regression tests",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_8"
+    ],
+    "text": "- Common Anti-Patterns to Avoid\n    - **God classes with all control logic**\n        - One class making all decisions\n        - Hard to test and maintain\n        - Violates single responsibility\n    - **Deep nesting of conditionals**\n        - Arrow anti-pattern (>>>>>)\n        - Hard to read and debug\n        - Missing edge cases\n    - **Magic numbers and strings**\n        - Hardcoded values scattered throughout\n        - No single source of truth\n        - Easy to introduce bugs\n    - **Complex boolean expressions**\n        - Long conditions hard to understand\n        - De Morgan's laws violations\n        - Logic errors in combinations\n\n- Real-World Examples\n    - **E-commerce order processing**\n        - State machine: Cart → Checkout → Payment → Shipping → Delivered\n        - Rules engine for discount calculations\n        - Event-driven inventory updates\n    - **Banking transaction processing**\n        - Decision tables for fraud detection\n        - Strategy pattern for different account types\n        - Configuration-driven approval workflows\n    - **Game development**\n        - State machines for character behaviors\n        - Event-driven game loops\n        - Rule-based AI decision making\n    - **IoT device management**\n        - Event-driven sensor processing\n        - State machines for device states\n        - Rule engines for automation rules",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_9"
+    ],
+    "text": "- Tools and Frameworks\n    - **State machine libraries**\n        - XState (JavaScript)\n        - Spring State Machine (Java)\n        - Stateless (C#)\n        - Transitions (Python)\n    - **Rule engines**\n        - Drools (JBoss)\n        - Easy Rules\n        - NRules\n        - OpenRules\n    - **Workflow engines**\n        - Camunda\n        - Activiti\n        - Flowable\n        - Zeebe\n    - **Functional programming**\n        - Ramda (JavaScript)\n        - Immutable.js\n        - Lodash/fp\n        - Cats (Scala)\n\n- Future of Control Logic\n    - **AI-assisted development**\n        - ML models that suggest control logic patterns\n        - Automated refactoring of complex logic\n        - Natural language to code conversion\n    - **Low-code/no-code platforms**\n        - Visual programming interfaces\n        - Drag-and-drop control logic\n        - Citizen developers building applications\n    - **Self-adapting systems**\n        - Systems that learn and optimize control logic\n        - A/B testing at scale\n        - Continuous improvement through data\n    - **Quantum computing approaches**\n        - Quantum algorithms for optimization problems\n        - Parallel processing of decision trees\n        - New paradigms for complex control logic",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "control-logic-made-easy-009_block_10"
+    ],
+    "text": "- Implementation Checklist\n    - Identify complex control logic in your codebase\n    - Choose appropriate patterns for each scenario\n    - Refactor using the selected patterns\n    - Add comprehensive tests\n    - Document the control logic clearly\n    - Monitor performance and maintainability\n    - Plan for future changes and extensions\n\n- Key Takeaways\n    - Control logic doesn't have to be complex\n    - Use patterns that match your problem domain\n    - Separate concerns: decisions vs actions\n    - Make logic visible and testable\n    - Choose the right tool for each job\n    - Keep learning new approaches and patterns\n\nThe art of simplifying control logic is about finding the right abstraction level. Too low and you drown in details, too high and you lose important nuances. The patterns above give you a toolkit to strike that balance.",
+    "type": "text"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_0"
+    ],
+    "text": "# Intro to AI Workflows\n\n- What are AI workflows?\n    - Systematic processes that combine multiple AI components to solve complex problems\n    - Like assembling a team of specialists, each AI handles their part\n    - The workflow orchestrates how data flows between different AI systems\n        - This is what makes AI practical for real-world applications\n        - Single AI models are powerful, but workflows are transformative",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_1"
+    ],
+    "text": "- Why do we need AI workflows?\n    - Real problems require multiple steps and different types of AI\n        - ex: customer service chatbot that needs to understand intent, check inventory, process payment\n            - Can't do all that with one model\n        - ex: content creation that researches, writes, edits, and formats\n    - You can combine specialized AI models for better results than general-purpose ones\n        - Each AI can focus on what it does best\n        - The workflow ensures smooth handoffs between steps\n\n- Should you always use complex workflows?\n    - If a single AI can solve your problem effectively, use that.\n    - If you need multiple specialized capabilities, then workflows make sense.\n    - Complex workflows add overhead - maintenance, debugging, coordination\n        - Sometimes simple is better",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_2"
+    ],
+    "text": "- What are AI workflows good for?\n    - Multi-step processes requiring different AI capabilities\n    - Quality assurance and iterative improvement\n    - Handling complex decision trees\n    - Scaling AI solutions across different use cases\n        - Where enterprise AI systems are built on workflow foundations\n        - Can adapt to different business needs\n\n- What are AI workflows bad for\n    - Simple tasks that one AI can handle perfectly\n        - Sometimes the workflow complexity outweighs the benefits\n    - Real-time applications needing instant responses\n        - Workflows add latency between steps\n    - When you need guaranteed outcomes\n        - Each step introduces potential failure points\n            - Workflows can be unpredictable if not designed carefully\n    - When you have limited compute resources\n        - Running multiple AI models is expensive",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_3"
+    ],
+    "text": "- Types of AI workflows\n    - **Sequential workflows**\n        - Step-by-step processing: input → AI1 → AI2 → AI3 → output\n        - Most common and straightforward\n            - Like assembly line processing\n                - Can use tools like Zapier, Make for simple sequences\n    - **Parallel workflows**\n        - Multiple AIs working simultaneously on different aspects\n        - Combine results at the end\n            - The data gets split and processed independently\n            - Different formats and structures get handled differently\n            - Image, text, audio all get processed in parallel\n        - Need a coordinator to merge results\n    - **Conditional workflows**\n        - Decision points that route data to different AIs based on conditions\n        - More complex but handles diverse inputs better\n        - Like a flowchart with AI at each decision point\n    - **Iterative workflows**\n        - AIs refine each other's outputs through multiple passes\n        - Quality improves with each iteration\n        - Can be resource-intensive but produces better results",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_4"
+    ],
+    "text": "- Core components of AI workflows\n    - **Data ingestion and preprocessing**\n        - Getting data into the right format for AI consumption\n        - Cleaning, normalizing, structuring raw inputs\n        - This step is crucial - garbage in, garbage out\n    - **AI processing units**\n        - The actual AI models doing the work\n        - Can be API calls to external services or local models\n        - Each unit specializes in a specific task\n    - **Data transformation layers**\n        - Converting outputs from one AI to inputs for the next\n        - Formatting, filtering, combining results\n        - This is where the \"workflow intelligence\" lives\n    - **Quality control and validation**\n        - Checking outputs meet requirements\n        - Error handling and fallback mechanisms\n        - Ensuring the final result is usable\n    - **Orchestration engine**\n        - Coordinates the entire flow\n        - Manages dependencies and timing\n        - Handles errors and retries",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_5"
+    ],
+    "text": "- What is an **orchestration engine**?\n    - The brain that coordinates all the AI components\n    - Takes raw input and decides which AIs to call and in what order\n        - Text analysis, image processing, decision making all get routed appropriately\n    - Manages the flow of data between components\n        - The orchestration layer ensures smooth handoffs\n        - Can use frameworks like LangChain, LlamaIndex for complex coordination\n        - Will learn optimal patterns for different types of problems\n            - Learns which AI combinations work best for specific tasks\n    - Outputs coordinated results\n        - The final output is a synthesis of multiple AI contributions\n        - Before synthesis it could be multiple independent results\n            - The orchestrator combines them into coherent output\n\n- Inside an orchestration engine\n    - Workflow definition\n        - JSON/YAML specifications of steps and dependencies\n    - State management\n        - Tracking data as it flows through the workflow\n            - Each step's output becomes next step's input\n            - Can have as many intermediate states as needed\n    - Error handling\n        - Fallback mechanisms when AIs fail\n        - Retry logic and alternative paths\n    - Monitoring and logging\n        - Tracking performance and debugging issues\n    - Notes\n        - Orchestration is a broad term, can also be called workflow management, pipeline coordination, etc\n        - Each workflow is usually a combination of sequential and parallel processing",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_6"
+    ],
+    "text": "- Types of AI components in workflows\n    - **Language models (LLMs)**\n        - Handle text generation, analysis, translation\n        - When you have text-heavy tasks, these are your go-to\n        - Have a lot of language tasks and their specialized models\n    - **Computer vision models**\n        - Process images and videos\n        - When you just have visual data, no text processing needed\n        - The workflow figures out the patterns between visual elements\n            - Won't know object relationships but you can combine with other AIs later\n    - **Classification and prediction models**\n        - Taking patterns from training data and applying to new inputs\n        - The prediction model gets a head start from pre-trained patterns\n    - **Custom business logic**\n        - You set rules for specific business needs and have AI components operating within them\n        - AI does the heavy lifting and you give feedback through rules\n        - AI learns optimal paths through your business constraints",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_7"
+    ],
+    "text": "- What are AI workflows actually used for?\n    - Content creation and marketing\n        - Research → outline → write → edit → publish\n        - Social media management\n    - Customer service automation\n        - Intent recognition → knowledge lookup → response generation\n        - Multi-channel support\n    - Data analysis and reporting\n        - Data extraction → analysis → visualization → insights\n        - Automated report generation\n    - Product development\n        - Requirements → design → prototyping → testing\n        - Quality assurance pipelines\n\n- Real-world workflow examples\n    - **Document processing pipeline**\n        - OCR → text extraction → classification → data structuring → validation\n        - Handles invoices, contracts, forms automatically\n    - **Personalized learning system**\n        - Assessment → skill analysis → content recommendation → progress tracking\n        - Adapts to individual learning patterns\n    - **Fraud detection system**\n        - Transaction analysis → pattern recognition → risk scoring → alert generation\n        - Multiple detection methods for comprehensive coverage\n    - **Code review automation**\n        - Static analysis → AI review → security scan → documentation check\n        - Comprehensive code quality assurance",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_8"
+    ],
+    "text": "- Building vs buying workflows\n    - **Building custom workflows**\n        - Full control over components and logic\n        - Can optimize for specific needs\n        - Requires technical expertise and maintenance\n    - **Using workflow platforms**\n        - Faster to implement\n        - Pre-built integrations\n        - Less maintenance overhead\n        - May have limitations in customization\n\n- Common workflow patterns\n    - **Fan-out/fan-in**: One input splits to multiple parallel processes, then recombines\n    - **Map-reduce**: Process large datasets by splitting work across multiple AIs\n    - **Saga pattern**: Long-running workflows with compensation for failures\n    - **Event-driven**: Workflows triggered by events rather than sequential steps\n\n- Challenges in AI workflows\n    - **Data format compatibility**\n        - Different AIs expect different input formats\n        - Need careful data transformation between steps\n    - **Error propagation**\n        - One failed AI can break the entire workflow\n        - Need robust error handling and fallbacks\n    - **Performance optimization**\n        - Balancing speed vs quality\n        - Managing compute costs\n    - **Version management**\n        - Keeping AI models updated across workflows\n        - Testing changes without breaking production",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_9"
+    ],
+    "text": "- Best practices for AI workflows\n    - Start simple, add complexity gradually\n    - Implement comprehensive logging and monitoring\n    - Design for failure - every component can fail\n    - Use caching to avoid redundant computations\n    - Test workflows end-to-end regularly\n        - Validate not just individual components but the entire flow\n    - Document workflows clearly for maintenance\n    - Monitor costs and performance metrics\n\n- The moment I \"got\" workflows\n    - Was trying to build a content creation system with one LLM\n    - Kept getting mediocre results on complex topics\n    - Broke it into: research AI → outline AI → writing AI → editing AI\n    - Each step improved the previous one's work\n    - Final output was dramatically better\n        - All those failed monolithic attempts were worth it for this breakthrough\n\n- Where AI workflows show up in modern applications\n    - Enterprise automation platforms\n    - AI-powered development tools\n    - Content management systems\n    - Even AI model training pipelines\n        - It's everywhere once you start looking",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "intro-to-ai-workflows-002_block_10"
+    ],
+    "text": "- Questions I still have about workflows\n    - How do you balance complexity vs maintainability?\n    - Are there universal workflow patterns that work across domains?\n    - Can AI learn to optimize workflows automatically?\n        - Or do we need human designers?\n\n- Future of AI workflows\n    - Self-optimizing workflows that learn from experience\n    - AI-designed workflows\n    - Cross-platform orchestration\n        - Unified workflows across cloud providers, on-premise, edge devices\n\nThis workflow journey changed how I approach AI problems - it's not about the biggest model, it's about the smartest combination. Every sophisticated AI application has workflow thinking baked into its DNA. The more I build, the more I see workflows as the secret sauce of practical AI.",
+    "type": "text"
+  }
+]

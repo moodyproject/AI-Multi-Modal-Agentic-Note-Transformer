@@ -1,0 +1,86 @@
+[
+  {
+    "blockIds": [
+      "api-everywhere-013_block_0"
+    ],
+    "text": "# APIs Everywhere\n\n- APIs are the nervous system of AI\n    - Without APIs, AI systems are just isolated brains\n    - APIs connect AI to the real world - data, tools, services\n    - Every major AI application today is built on API integrations\n        - ChatGPT wouldn't exist without OpenAI's API\n\n- The API-first philosophy\n    - Build your AI system to be API-native from day one\n    - APIs enable composability - mix and match different services\n    - APIs enable scalability - deploy once, use everywhere\n    - APIs enable collaboration - others can build on your work\n        - The Unix philosophy applied to AI",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_1"
+    ],
+    "text": "- The evolution of AI APIs\n    - 2010s: Model APIs (just inference)\n        - \"Give me text, get back generated text\"\n    - 2020s: Tool APIs (function calling)\n        - \"Execute this function with these parameters\"\n    - Future: Agent APIs (autonomous action)\n        - \"Achieve this goal using available tools\"\n        - We're still in the tool phase\n\n- Model APIs: The foundation\n    - OpenAI, Anthropic, Google, Meta - all offer model APIs\n    - Standard interface: prompt → completion\n    - But underneath: massive complexity in tokenization, attention, etc.\n    - Cost optimization becomes critical\n        - Every API call costs money, every token matters",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_2"
+    ],
+    "text": "- Tool integration APIs\n    - Weather APIs, calendar APIs, database APIs\n    - The breakthrough: Structured tool calling\n        - Agent can say \"I need to call function X with args Y\"\n        - System executes it and feeds result back\n        - Suddenly AI can affect the real world\n\n- Internal APIs in AI systems\n    - Vector databases for retrieval\n    - Embedding services for semantic search\n    - Monitoring and logging APIs\n    - Model fine-tuning APIs\n        - AI systems talk to each other via APIs",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_3"
+    ],
+    "text": "- API rate limits and quotas\n    - Every API has limits - requests per minute, per day\n    - Design your system to handle rate limits gracefully\n    - Implement queuing, caching, fallback strategies\n    - Cost monitoring becomes essential\n        - One runaway loop can bankrupt you\n\n- API versioning and compatibility\n    - APIs change over time - breaking changes happen\n    - Semantic versioning helps but doesn't prevent issues\n    - Maintain backward compatibility or have migration plans\n    - Test against multiple API versions\n        - Treat API providers like unreliable dependencies",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_4"
+    ],
+    "text": "- Authentication and security\n    - API keys, OAuth, JWT tokens\n    - Never commit keys to code (duh)\n    - Rotate keys regularly\n    - Monitor for unusual usage patterns\n    - Use least-privilege principles\n        - That weather API key shouldn't access your bank\n\n- Error handling in API calls\n    - Networks are unreliable - timeouts happen\n    - APIs return 500 errors, rate limit errors, auth errors\n    - Implement exponential backoff\n    - Have fallback strategies\n    - Log everything for debugging\n        - \"It works in development\" is not acceptable",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_5"
+    ],
+    "text": "- API performance optimization\n    - Latency matters - users notice 100ms delays\n    - Batch requests when possible\n    - Cache frequently accessed data\n    - Use streaming for large responses\n    - Compress payloads\n        - Optimize for the network bottleneck\n\n- The economics of API usage\n    - Input tokens vs output tokens - different pricing\n    - Fine-tuning costs vs inference costs\n    - Free tiers vs paid tiers\n    - Volume discounts for high usage\n        - Understanding the pricing model saves money",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_6"
+    ],
+    "text": "- API monitoring and observability\n    - Track API call success rates\n    - Monitor latency and throughput\n    - Alert on failures or performance degradation\n    - Log API usage for cost analysis\n    - Debug with request/response tracing\n        - You can't improve what you can't measure\n\n- API composition patterns\n    - Chain APIs together: Search → Summarize → Translate\n    - Parallel execution: Call multiple APIs simultaneously\n    - Conditional logic: If API A fails, try API B\n    - Loop patterns: Retry with backoff\n        - These patterns become your system's \"control flow\"",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_7"
+    ],
+    "text": "- Third-party API risks\n    - Vendor lock-in: What if they change pricing?\n    - Service outages: APIs go down\n    - Data privacy: Where does your data go?\n    - Quality degradation: Models get worse over time\n    - Deprecation: APIs get shut down\n        - Always have exit strategies\n\n- Building your own APIs\n    - Expose your AI capabilities as APIs\n    - Standardize interfaces for consistency\n    - Version your APIs properly\n    - Document thoroughly\n    - Provide SDKs and examples\n        - Make it easy for others to integrate",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_8"
+    ],
+    "text": "- API testing strategies\n    - Unit test API integrations\n    - Mock external APIs for testing\n    - Integration tests with real APIs (carefully)\n    - Load testing for performance\n    - Chaos engineering for resilience\n        - Test failure scenarios before they happen\n\n- The future of AI APIs\n    - More specialized APIs: Code generation, image analysis, etc.\n    - Real-time streaming APIs\n    - Agent-to-agent communication protocols\n    - Decentralized API networks\n    - AI-generated APIs?\n        - The meta-layer keeps growing",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_9"
+    ],
+    "text": "- My API horror stories\n    - Built a system that hit rate limits during peak hours\n    - Forgot to handle API key expiration\n    - Assumed API responses would always be valid JSON\n    - Didn't monitor API costs until the bill came\n        - These mistakes cost time and money\n\n- API best practices I've learned\n    - Always check API status pages\n    - Implement circuit breakers for unreliable APIs\n    - Use API gateways for centralized management\n    - Cache aggressively but intelligently\n    - Monitor costs in real-time\n        - Treat APIs as critical infrastructure",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_10"
+    ],
+    "text": "- The API ecosystem\n    - Zapier for no-code integrations\n    - Postman for API testing\n    - Kong/Apigee for API management\n    - Webhooks for event-driven architectures\n        - The tooling keeps getting better\n\n- APIs and the AI product lifecycle\n    - MVP: Use existing APIs (fast to market)\n    - Growth: Optimize API usage (cost efficiency)\n    - Scale: Build custom APIs (performance, control)\n    - Enterprise: API management platforms (governance)\n        - Different stages require different API strategies",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-everywhere-013_block_11"
+    ],
+    "text": "- The philosophical side\n    - APIs democratize AI capabilities\n    - APIs enable the \"prompt engineer\" economy\n    - APIs create network effects\n    - APIs blur the line between products and platforms\n        - Everything becomes composable\n\n- My predictions for AI APIs\n    - More standardization efforts (OpenAPI for AI)\n    - Better debugging tools\n    - AI-assisted API development\n    - Real-time collaborative APIs\n        - The infrastructure will mature rapidly\n\n- Final thoughts on APIs\n    - APIs are not an afterthought - they're the core\n    - Good API design separates great AI systems from failures\n    - The best AI products feel like single applications\n    - But underneath, they're sophisticated API orchestrations\n        - Master the APIs, master the AI landscape",
+    "type": "text"
+  }
+]

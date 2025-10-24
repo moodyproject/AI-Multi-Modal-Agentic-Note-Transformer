@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_0"
+    ],
+    "text": "# AI Architecture Types\n\n- The architecture zoo in AI\n    - AI isn't one thing - there are dozens of different architectures\n    - Each one is optimized for different types of problems\n    - Choosing the right architecture is half the battle\n    - Like picking the right tool for a job - hammer for nails, screwdriver for screws\n\n- Why so many architectures?\n    - Different problems require different approaches\n        - Images need spatial understanding (CNNs)\n        - Sequences need temporal memory (RNNs)\n        - Text needs attention mechanisms (Transformers)\n    - Hardware constraints matter\n        - Some architectures are GPU-hungry\n        - Some work better on edge devices\n    - Research keeps evolving - new architectures emerge regularly\n\n- The classic neural network (MLP)\n    - Multi-Layer Perceptron - the OG neural network\n    - Just layers of neurons connected to everything\n    - Good for: Tabular data, simple classification\n    - Bad for: Sequences, images (no spatial/temporal understanding)\n    - Still used as building blocks in bigger architectures",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_1"
+    ],
+    "text": "- Convolutional Neural Networks (CNNs)\n    - Designed specifically for images and spatial data\n    - Convolution layers scan for patterns at different scales\n    - Pooling layers reduce dimensionality while preserving important features\n    - Amazing for: Computer vision, image classification, object detection\n    - Also works for: Audio spectrograms, some NLP tasks\n        - But not great for long sequences\n\n- Recurrent Neural Networks (RNNs)\n    - Built for sequences and temporal data\n    - Hidden state carries information forward through time\n    - Can handle variable-length inputs\n    - Good for: Time series, language modeling, speech recognition\n    - Problems: Vanishing gradients, difficulty learning long dependencies\n        - Enter LSTM and GRU to fix this",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_2"
+    ],
+    "text": "- Long Short-Term Memory (LSTM)\n    - RNN on steroids - solves the vanishing gradient problem\n    - Has gates to control what information to keep/forget/add\n    - Can learn very long-term dependencies\n    - Still the go-to for many sequence tasks\n    - But computationally expensive and slow to train\n        - That's why attention mechanisms became popular\n\n- Gated Recurrent Units (GRU)\n    - Simpler version of LSTM with fewer parameters\n    - Similar performance to LSTM in many cases\n    - Faster to train, less prone to overfitting\n    - Good compromise between complexity and performance\n        - Often my first choice for sequence modeling",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_3"
+    ],
+    "text": "- Attention mechanisms\n    - Instead of compressing everything into a fixed-size vector\n    - Learn to focus on relevant parts of the input\n    - Self-attention: Attend to different parts of the same sequence\n    - Cross-attention: Attend between different modalities\n        - The key insight that led to transformers\n\n- The Transformer architecture\n    - Attention is all you need - the paper that changed everything\n    - Encoder-decoder structure with self-attention everywhere\n    - No recurrence or convolution - parallelizable and scalable\n    - Multi-head attention allows learning different types of relationships\n    - Position embeddings add sequence information\n        - GPT, BERT, T5 all built on transformers",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_4"
+    ],
+    "text": "- Encoder-only transformers (BERT)\n    - Bidirectional attention - can see the whole sequence\n    - Great for understanding context and relationships\n    - Perfect for: Classification, named entity recognition, question answering\n    - Pre-training objectives: Masked language modeling, next sentence prediction\n        - Fine-tune for downstream tasks\n\n- Decoder-only transformers (GPT)\n    - Autoregressive - generate one token at a time\n    - Unidirectional attention (can only see previous tokens)\n    - Excellent for: Text generation, completion tasks\n    - Pre-training: Predict next token given previous context\n        - Fine-tuning with RLHF makes them conversational",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_5"
+    ],
+    "text": "- Encoder-decoder transformers (T5, BART)\n    - Best of both worlds - understand input, generate output\n    - Good for: Translation, summarization, question answering\n    - Can handle different input/output modalities\n    - More complex but very powerful for many tasks\n\n- Vision transformers (ViT)\n    - Apply transformer architecture directly to images\n    - Split image into patches, treat as sequence\n    - Self-attention learns spatial relationships\n    - Competitive with CNNs on image tasks\n    - Scalable to huge datasets and models\n        - But needs lots of data to train well",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_6"
+    ],
+    "text": "- Generative Adversarial Networks (GANs)\n    - Two networks competing against each other\n    - Generator creates fake data, discriminator distinguishes real/fake\n    - Can generate incredibly realistic images, audio, text\n    - Unstable training - mode collapse, vanishing gradients\n    - Applications: Image synthesis, style transfer, data augmentation\n\n- Diffusion models\n    - Gradually add noise to data, then learn to remove it\n    - Stable Diffusion, DALL-E 2, Imagen all use this\n    - Generate high-quality images from text\n    - More stable than GANs, better for conditional generation\n    - Computationally expensive but worth it for quality",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_7"
+    ],
+    "text": "- Graph Neural Networks (GNNs)\n    - For data with graph structure - social networks, molecules, knowledge graphs\n    - Message passing between nodes\n    - Can learn node/edge representations\n    - Applications: Drug discovery, recommendation systems, traffic prediction\n        - Still emerging but very powerful for structured data\n\n- Mixture of Experts (MoE)\n    - Instead of one big model, have multiple specialized experts\n    - Routing network decides which experts to use for each input\n    - Scales model size without proportional compute increase\n    - Used in large language models like GLaM, Switch Transformer\n        - The future of scaling AI systems",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_8"
+    ],
+    "text": "- Hybrid architectures\n    - Combine different approaches for best results\n    - CNN + RNN for video understanding\n    - CNN + Transformer for vision-language tasks\n    - RNN + Attention for better sequence modeling\n        - Most real-world systems are hybrids\n\n- Architecture search and AutoML\n    - Neural Architecture Search (NAS) - automatically find good architectures\n    - Population-based training, evolutionary algorithms\n    - Reinforcement learning to design networks\n    - Makes architecture design more systematic\n        - But still expensive and not always better than human design\n\n- Efficient architectures for edge devices\n    - MobileNet, EfficientNet - optimized for mobile/edge\n    - Quantization, pruning, knowledge distillation\n    - Trade accuracy for speed and memory usage\n    - Critical for deploying AI in the real world\n        - Most users don't have A100 GPUs",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_9"
+    ],
+    "text": "- The scaling laws revolution\n    - Bigger models + more data = better performance\n    - Simple scaling often beats fancy architectures\n    - But architecture still matters for efficiency\n    - Chinchilla scaling laws: optimal model/data ratios\n        - Bigger isn't always better - balance matters\n\n- Multimodal architectures\n    - Handle multiple input types simultaneously\n    - CLIP: Contrastive learning between images and text\n    - Flamingo, PaLM-E: Vision + language models\n    - Can transfer knowledge between modalities\n        - The future is multimodal AI\n\n- My architecture decision framework\n    - Start with problem type: images → CNN/ViT, sequences → RNN/Transformer\n    - Consider compute budget and latency requirements\n    - Look at existing benchmarks and papers\n    - Prototype with simple architectures first\n    - Iterate and improve based on data\n        - Don't over-engineer from the start",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-architecture-types-003_block_10"
+    ],
+    "text": "- The evolution of architectures\n    - From perceptrons (1950s) to deep learning (2010s)\n    - Each generation builds on previous insights\n    - Research accelerates - new architectures every year\n    - But fundamentals (backprop, optimization) stay the same\n        - Standing on the shoulders of giants\n\n- Architecture vs training vs data\n    - All three matter, but data quality is often most important\n    - Good architecture amplifies good data\n    - Bad architecture can ruin even good data\n    - Training techniques (optimization, regularization) are crucial\n        - It's a holistic system\n\n- Debugging architectures\n    - Overfitting: Model too complex for data\n    - Underfitting: Model too simple for task\n    - Gradient issues: Vanishing/exploding gradients\n    - Architecture mismatches: Wrong inductive biases\n        - Systematic debugging saves weeks of work\n\n- The future of AI architectures\n    - More efficient attention mechanisms (sparse, linear)\n    - Better multimodal integration\n    - Architecture search becoming mainstream\n    - Hardware-aware design (TPU, neuromorphic chips)\n    - Smaller, more capable models\n        - The field keeps evolving\n\n- Architecture as art and science\n    - Creativity in designing novel architectures\n    - Scientific rigor in evaluating and comparing\n    - Intuition from years of experience\n    - Mathematics providing the foundation\n        - Beautiful intersection of disciplines\n\n- Common architecture mistakes\n    - Using transformers for everything (they're not always best)\n    - Ignoring inductive biases of the problem\n    - Not considering inference costs\n    - Over-engineering simple problems\n        - Keep it simple when possible\n\n- My current architecture preferences\n    - Transformers for most NLP tasks\n    - CNNs still great for many vision tasks\n    - Hybrids for complex multimodal problems\n    - Always start simple, add complexity as needed\n        - Experience teaches you what works\n\n- The architecture landscape keeps changing\n    - New papers every week introduce novel ideas\n    - Hard to keep up, but fundamentals remain\n    - Focus on understanding core principles\n    - Adapt and learn from the community\n        - AI architecture is a living field",
+    "type": "text"
+  }
+]

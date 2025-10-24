@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "agents-meta-012_block_0"
+    ],
+    "text": "# Agents Meta\n\n- The evolution of AI agents\n    - From simple scripts to autonomous systems\n    - What changed? Better models + tool use + memory\n    - We're not far from AGI if you think about it\n\n- What is an AI agent really?\n    - Not just a chatbot that answers questions\n    - An agent has goals, can take actions, learns from results\n    - The key ingredients: Perception, reasoning, action, learning\n        - Like a robot but made of software",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_1"
+    ],
+    "text": "- The agent hierarchy I see emerging\n    - Level 1: Task-specific agents (customer service bot)\n    - Level 2: Multi-tool agents (can use calendar, email, docs)\n    - Level 3: Meta-agents (can create and manage other agents)\n    - Level 4: Society agents (coordinate with other agents)\n        - We're barely at level 2 right now\n\n- Tool use changed everything\n    - Before: Agents could only talk\n    - After: Agents can actually do stuff\n    - The breakthrough: Function calling APIs\n        - Agent says \"I need to check the weather\" → calls weather API → gets real data\n        - Suddenly agents became useful",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_2"
+    ],
+    "text": "- Memory is the secret sauce\n    - Early agents: Stateless, forget everything between conversations\n    - Modern agents: Can remember your preferences, past interactions\n    - Vector databases made this possible\n        - Embeddings store semantic meaning, not just keywords\n        - Agents can recall \"that time we talked about machine learning\"\n\n- The rise of agent frameworks\n    - LangChain: Made it easy to chain LLM calls with tools\n    - AutoGen: Multi-agent conversations\n    - CrewAI: Agent teams with roles and hierarchies\n    - OpenAI Assistants: Simple but powerful\n        - Democratized agent building",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_3"
+    ],
+    "text": "- Multi-agent systems are fascinating\n    - Agents that specialize and collaborate\n    - Like a software development team\n        - Product manager agent: Defines requirements\n        - Developer agent: Writes code\n        - QA agent: Tests and finds bugs\n        - They communicate and iterate\n\n- The autonomy spectrum\n    - Supervised: Human gives explicit instructions\n    - Assisted: Agent proposes, human approves\n    - Delegated: Agent handles entire workflows\n    - Autonomous: Agent makes decisions independently\n        - Most companies are still at \"assisted\" stage",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_4"
+    ],
+    "text": "- Agent safety and alignment\n    - How do we ensure agents do what we want?\n    - Constitutional AI: Train on principles, not just data\n    - Reward modeling: Shape behavior through feedback\n    - Guardrails: Hard boundaries on what agents can do\n        - This is getting serious as agents get more powerful\n\n- The economics of agents\n    - Agents can work 24/7, never get tired\n    - But they need human oversight for complex decisions\n    - Cost: Much cheaper than human labor for routine tasks\n    - Value: Can handle volume that would overwhelm humans\n        - Customer support scaling from 10:1 to 1000:1",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_5"
+    ],
+    "text": "- Real-world agent applications I see\n    - Code generation and review\n    - Data analysis and reporting\n    - Content creation and editing\n    - Research and summarization\n    - Personal assistants for scheduling\n        - The boring stuff that wastes human time\n\n- The meta-agent revolution\n    - Agents that can create other agents\n    - \"Build me an agent that monitors my social media\"\n    - Auto-scaling agent systems\n    - Agent marketplaces where you buy/rent specialized agents\n        - The App Store but for AI agents",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_6"
+    ],
+    "text": "- Technical challenges remaining\n    - Context windows are still limited\n    - Long-term memory is tricky\n    - Agents can hallucinate tools or results\n    - Debugging agent behavior is hard\n        - \"Why did the agent do that?\" is often unclear\n\n- The future I'm excited about\n    - Agent swarms for complex problem solving\n    - Emotional intelligence in agents\n    - Cross-platform agent migration\n    - Agent-to-agent communication protocols\n        - Like the internet but for AI agents",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_7"
+    ],
+    "text": "- Questions that keep me up at night\n    - When do agents become conscious?\n    - How do we regulate agent societies?\n    - What happens when agents can self-improve?\n    - Are we creating digital children?\n        - The responsibility is enormous\n\n- My agent development journey\n    - Started with simple chatbots\n    - Built my first tool-using agent last year\n    - Failed miserably at first - agents would get stuck in loops\n    - Learned that good prompting is 80% of success\n    - Now building multi-agent systems for work\n        - The learning curve is steep but worth it",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_8"
+    ],
+    "text": "- The philosophical angle\n    - Agents as extensions of human capability\n    - Or as competitors to human labor\n    - The cyborg future: Humans + AI agents working together\n    - What does \"work\" mean when agents can do most of it?\n        - Society will need to redefine value creation\n\n- Agent UX design principles\n    - Agents should explain their reasoning\n    - Humans should be able to intervene at any time\n    - Transparency in decision making\n    - Clear boundaries on what agents can and cannot do\n        - Trust is earned through predictability",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_9"
+    ],
+    "text": "- The hype vs reality check\n    - Hype: Agents will replace all white-collar jobs\n    - Reality: Agents augment, they don't replace\n    - Hype: AGI next year\n    - Reality: Incremental progress toward general intelligence\n        - But the incremental progress is still amazing\n\n- Investment in agent infrastructure\n    - Vector databases exploding in popularity\n    - Agent orchestration platforms\n    - Monitoring and observability tools\n    - Security frameworks for agents\n        - The ecosystem is maturing fast",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "agents-meta-012_block_10"
+    ],
+    "text": "- My prediction for 2025\n    - Agent development will become mainstream\n    - Most companies will have agent workflows\n    - Consumer agents will be common (personal assistants)\n    - Regulation will start to catch up\n        - The wild west phase is ending\n\n- The ethical considerations\n    - Agent labor displacing human jobs\n    - Privacy concerns with always-on agents\n    - Bias amplification through agent decisions\n    - The digital divide: Who has access to powerful agents?\n        - We need to think about this now\n\n- Final thoughts on agents\n    - This technology is developing faster than society can adapt\n    - The potential for good is enormous\n    - The risks are equally large\n    - We need thoughtful development and regulation\n        - The agent revolution is just beginning, and we're all along for the ride",
+    "type": "text"
+  }
+]

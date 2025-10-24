@@ -1,0 +1,33 @@
+{
+  "name": "ai-multi-modal-agentic-note-transformer",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@langchain/openai": "^0.1.0",
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.7",
+    "langchain": "^0.2.0",
+    "openai": "^6.3.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dry-run": "tsx src/dryrun.ts",
+    "validate": "tsx src/validation/validate.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "description": "AI-powered content transformation system that converts Notion notes into technical documentation, beginner explainers, and blog posts using LangChain and OpenAI",
+  "keywords": ["ai", "langchain", "notion", "openai", "typescript", "nlp", "content-generation", "embeddings"],
+  "author": "Moody Project",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moodyproject/AI-Multi-Modal-Agentic-Note-Transformer.git"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

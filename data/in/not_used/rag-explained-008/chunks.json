@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "rag-explained-008_block_0"
+    ],
+    "text": "# RAG Explained\n\n- What the heck is RAG?\n    - RAG stands for Retrieval-Augmented Generation\n    - It's basically giving AI systems a memory or reference library to pull from\n    - Instead of just generating text from what it was trained on, it can look up specific information\n    - Like having a giant knowledge base that the AI can search through before answering",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_1"
+    ],
+    "text": "- Why would you need this?\n    - Regular language models have knowledge cutoff dates\n        - GPT-4 was trained on data up to 2023, so it doesn't know about events after that\n        - What if you want the AI to answer questions about current events or your company's internal documents?\n    - Accuracy matters\n        - Sometimes AIs hallucinate or make up facts\n        - RAG lets you ground the AI's responses in real, verifiable information\n    - Domain-specific knowledge\n        - If you're building an AI for legal advice, you want it to reference actual laws\n        - Medical AI should cite real medical studies, not just general knowledge",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_2"
+    ],
+    "text": "- How does RAG actually work?\n    - It's a three-step process: Retrieve, Augment, Generate\n        - **Retrieve**: Find relevant information from your knowledge base\n        - **Augment**: Add that information to the AI's prompt/context\n        - **Generate**: Let the AI create a response using both its training and the retrieved info",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_3"
+    ],
+    "text": "- The Retrieve Step\n    - You need a knowledge base first\n        - Could be documents, PDFs, web pages, database records\n        - Break them into smaller chunks (paragraphs, sentences)\n        - Create embeddings - turn text into numerical vectors that capture meaning\n    - When a user asks a question\n        - Convert their question into an embedding too\n        - Find the most similar chunks in your knowledge base\n        - Use similarity search (like cosine similarity) to find the best matches\n    - Vector databases are key here\n        - Pinecone, Weaviate, Chroma - these store and search embeddings efficiently\n        - Can handle millions of chunks quickly",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_4"
+    ],
+    "text": "- The Augment Step\n    - Take the retrieved chunks and add them to the prompt\n    - This gives the AI context it wouldn't have otherwise\n    - Like handing the AI a cheat sheet before the test\n    - But you have to be careful about prompt length limits\n        - Can't stuff 100 pages into every prompt\n        - Need to select the most relevant chunks only",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_5"
+    ],
+    "text": "- The Generate Step\n    - The AI gets the original question + retrieved context\n    - It generates a response that's informed by both its training and the specific documents\n    - The response should cite sources or reference the retrieved information\n    - Makes the output more trustworthy and verifiable",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_6"
+    ],
+    "text": "- What's the difference between RAG and fine-tuning?\n    - Fine-tuning changes the AI's weights permanently\n        - Like teaching it new facts that become part of its \"brain\"\n        - Takes time and compute resources\n        - Once done, you can't easily update the knowledge\n    - RAG is more like giving it reference books\n        - The AI stays the same, but gets access to new information\n        - Easy to update - just add new documents to your knowledge base\n        - No retraining required",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_7"
+    ],
+    "text": "- Real-world applications I've seen\n    - Customer support chatbots\n        - Instead of generic responses, they can look up your product documentation\n        - \"How do I reset my password?\" → Retrieves the exact steps from your help docs\n    - Legal research assistants\n        - Search through case law and statutes\n        - Generate summaries with proper citations\n    - Medical diagnosis helpers\n        - Reference latest research papers and treatment guidelines\n        - But always with human oversight!\n    - Code generation tools\n        - Search through your codebase to understand patterns\n        - Generate code that follows your team's conventions",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_8"
+    ],
+    "text": "- What are the challenges with RAG?\n    - Quality of retrieval matters a lot\n        - If you retrieve irrelevant or outdated information, the AI will use it\n        - Garbage in, garbage out\n    - Chunking strategy is crucial\n        - Too big chunks: might include irrelevant info\n        - Too small: might lose context\n        - Need to experiment with different sizes\n    - Embeddings need to be good\n        - Different embedding models capture different aspects of meaning\n        - Some work better for code, others for general text\n    - Cost and latency\n        - Embedding creation takes time\n        - Vector searches add latency to responses\n        - But getting better with optimized implementations",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_9"
+    ],
+    "text": "- How do you implement RAG?\n    - Choose your components\n        - Embedding model: OpenAI Ada, Cohere, or open-source like Sentence Transformers\n        - Vector database: Pinecone for cloud, Chroma for local\n        - LLM: Whatever you're already using (GPT-4, Claude, etc.)\n    - Data preparation\n        - Clean and chunk your documents\n        - Create embeddings for each chunk\n        - Store in vector database with metadata (source, date, etc.)\n    - Query processing\n        - Embed the user's question\n        - Search for similar chunks\n        - Pass top results to LLM with prompt engineering\n    - Frameworks that make this easier\n        - LangChain has RAG templates\n        - LlamaIndex (formerly GPT Index)\n        - Haystack from deepset",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "rag-explained-008_block_10"
+    ],
+    "text": "- Advanced RAG techniques\n    - Re-ranking retrieved results\n        - First get candidates with vector search\n        - Then use a cross-encoder to rank them better\n        - More accurate but slower\n    - Multi-query retrieval\n        - Generate multiple versions of the query\n        - Retrieve for each, then combine results\n        - Helps with different ways people might ask the same thing\n    - HyDE (Hypothetical Document Embeddings)\n        - Generate a hypothetical answer first\n        - Use that to find relevant documents\n        - Useful when queries are vague\n    - Fusion in decoder\n        - Instead of just adding retrieved text to prompt\n        - Train the model to better integrate retrieved information\n\n- Is RAG the future?\n    - It's becoming the standard for knowledge-intensive tasks\n    - Especially as models get larger and more capable\n    - But it's not a silver bullet\n        - Still need good data curation\n        - Still need prompt engineering\n        - Human oversight is still crucial\n    - The field is evolving quickly\n        - Better retrieval methods\n        - More efficient architectures\n        - Integration with other AI techniques\n\n- My thoughts on RAG\n    - It's elegant in its simplicity\n    - Gives you control over what the AI knows\n    - Makes AI systems more trustworthy and auditable\n    - But it's not magic - still requires careful implementation\n    - Excited to see how it evolves, especially with multimodal retrieval (images, audio)\n\n- Questions I still have\n    - How well does it scale to massive knowledge bases?\n    - What's the best way to handle conflicting information?\n    - How do you measure RAG system performance?\n    - Will we see RAG built into base models someday?",
+    "type": "text"
+  }
+]

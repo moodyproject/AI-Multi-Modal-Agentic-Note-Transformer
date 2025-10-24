@@ -1,0 +1,230 @@
+# API Simple
+
+- What the heck is an API?
+    - API stands for Application Programming Interface
+    - It's basically a messenger that lets different software talk to each other
+    - Like a waiter in a restaurant - takes your order to the kitchen and brings back your food
+    - Software doesn't speak the same language, APIs translate between them
+
+- Why should I care about APIs?
+    - Everything in tech uses APIs now
+        - Apps on your phone connect to servers via APIs
+        - Websites pull data from databases through APIs
+        - Payment systems, social media, weather apps - all use APIs
+    - If you want to build anything, you'll need to use APIs
+        - Can't build everything from scratch
+        - APIs let you leverage other people's work
+    - Makes software composable
+        - Like Lego blocks - snap different pieces together
+
+- How does an API actually work?
+    - Client makes a request to the API
+        - "Hey API, can you get me the weather for New York?"
+    - API processes the request
+        - Talks to database, does calculations, whatever it needs to do
+    - API sends back a response
+        - "Here's the weather data you asked for"
+    - That's the basic request-response cycle
+        - Client → Request → API → Response → Client
+
+- What does a request look like?
+    - HTTP methods tell the API what you want to do
+        - GET: "give me some data"
+        - POST: "create something new"
+        - PUT: "update something that exists"
+        - DELETE: "remove something"
+    - URLs specify what resource you want
+        - api.weather.com/current?city=newyork
+        - The endpoint is like the address
+    - Headers provide metadata
+        - Authentication tokens
+        - Content type (JSON, XML, etc.)
+        - Caching instructions
+    - Body contains the actual data (for POST/PUT)
+        - JSON object with the information to create/update
+
+- What does a response look like?
+    - Status codes tell you what happened
+        - 200: "Everything worked great!"
+        - 404: "That thing you asked for doesn't exist"
+        - 500: "Something broke on our end"
+        - 401: "You're not allowed to do that"
+    - Headers with response metadata
+        - Content type, caching info, etc.
+    - Body with the actual data
+        - Usually JSON format these days
+        - Sometimes XML or plain text
+
+- REST APIs - the most common type
+    - REST stands for Representational State Transfer
+    - It's a style guide for designing APIs
+    - Key principles:
+        - Stateless: Each request is independent
+        - Resources: Everything is a resource with a URL
+        - HTTP methods: Use GET, POST, PUT, DELETE properly
+        - JSON responses: Human and machine readable
+    - Why REST won:
+        - Simple and consistent
+        - Works with existing web infrastructure
+        - Easy to understand and debug
+
+- Authentication - how do APIs know who you are?
+    - API keys: Like a password for your app
+        - Send it in headers: "Authorization: Bearer your-api-key"
+        - Good for server-to-server communication
+    - OAuth: More complex but user-friendly
+        - "Login with Google/Facebook" uses OAuth
+        - User gives permission without sharing password
+    - JWT tokens: JSON Web Tokens
+        - Contains user info and permissions
+        - Signed so you know it's legitimate
+        - Expires after a time for security
+
+- Real-world API examples I've used
+    - Weather API
+        - GET https://api.weather.com/v1/current?city=boston
+        - Returns temperature, conditions, forecast
+        - Used this to build a weather dashboard
+    - Payment processing (Stripe API)
+        - POST to create a payment intent
+        - Webhooks notify when payment succeeds
+        - Handles all the PCI compliance for you
+    - Social media APIs
+        - Twitter API to post tweets programmatically
+        - Instagram API to get user's photos
+        - But they have strict rate limits and permissions
+    - Google Maps API
+        - Geocoding: Convert addresses to coordinates
+        - Directions: Get driving/walking routes
+        - Places: Find nearby restaurants, stores
+
+- What are the different types of APIs?
+    - REST APIs: Most common, uses HTTP
+    - GraphQL APIs: Let you request exactly what you need
+        - Instead of multiple REST calls, one query gets everything
+        - Like SQL but for APIs
+    - SOAP APIs: Older, more complex, uses XML
+        - Still used in enterprise software
+        - Very strict about message format
+    - WebSocket APIs: Real-time communication
+        - Like chat apps, live updates
+        - Persistent connection instead of request-response
+
+- Rate limiting - why APIs have rules
+    - APIs cost money to run
+        - Servers, databases, bandwidth
+        - Can't let one user hog all resources
+    - Prevents abuse
+        - Bots trying to break things
+        - Accidental infinite loops in code
+    - Common limits:
+        - 1000 requests per hour
+        - 10000 per day
+        - Based on your API key tier
+    - What happens when you hit the limit?
+        - 429 Too Many Requests status code
+        - Have to wait until the window resets
+
+- Error handling - when things go wrong
+    - Network issues
+        - Connection timeout, DNS problems
+        - Your code needs to retry or handle gracefully
+    - API changes
+        - They update their API and break your code
+        - Versioning helps: api/v1/ vs api/v2/
+    - Rate limits (as above)
+    - Invalid requests
+        - Missing required parameters
+        - Wrong data format
+        - Read the error message in the response!
+
+- Testing APIs - how do you know they work?
+    - Postman or Insomnia: GUI tools for testing APIs
+        - Save requests, organize into collections
+        - Generate code snippets for your language
+    - curl commands in terminal
+        - curl -X GET "https://api.example.com/users"
+        - Great for quick testing
+    - Unit tests in your code
+        - Mock the API responses for testing
+        - Don't hit real APIs in tests (they might charge you)
+    - Documentation is crucial
+        - OpenAPI/Swagger specs
+        - Examples for every endpoint
+
+- API design best practices I've learned
+    - Use consistent naming
+        - /users for getting users
+        - /users/{id} for specific user
+        - /users/{id}/posts for user's posts
+    - Version your APIs
+        - /v1/users, /v2/users
+        - Don't break existing users
+    - Provide clear error messages
+        - Not just "Error 500" but "Database connection failed"
+    - Document everything
+        - Parameters, response formats, examples
+        - Authentication requirements
+    - Use appropriate HTTP status codes
+        - 200 for success, 201 for created, 204 for no content
+
+- Building your own APIs
+    - Choose a framework
+        - Express.js for Node.js
+        - FastAPI for Python
+        - Spring Boot for Java
+    - Design the endpoints first
+        - What resources do you expose?
+        - What operations make sense?
+    - Implement authentication
+        - Don't roll your own crypto
+        - Use established libraries
+    - Add logging and monitoring
+        - Know when things break
+        - Track usage patterns
+    - Write tests
+        - Unit tests for logic
+        - Integration tests for full requests
+
+- Common API mistakes I've made
+    - Not handling errors properly
+        - Code crashed when API returned unexpected format
+        - Should validate responses
+    - Ignoring rate limits
+        - Got banned from an API for spamming requests
+        - Now I always check limits and add delays
+    - Not reading documentation carefully
+        - Assumed parameters worked one way, actually different
+        - RTFM (Read The Fine Manual)
+    - Storing API keys in code
+        - Pushed to GitHub by accident
+        - Someone else used up my free quota
+        - Use environment variables!
+
+- The future of APIs
+    - GraphQL gaining popularity
+        - More flexible than REST
+        - Client specifies exactly what data it needs
+    - Real-time APIs with WebSockets
+        - For live dashboards, chat, gaming
+    - AI-powered APIs
+        - Natural language interfaces
+        - Auto-generated API documentation
+    - API marketplaces
+        - Buy/sell API access
+        - Like AWS Marketplace but for APIs
+
+- My thoughts on APIs
+    - They're the plumbing of the internet
+    - Invisible but essential
+    - Learning APIs opened up so many possibilities
+    - Start with simple GET requests, build up from there
+    - Documentation is your best friend
+    - Always handle errors gracefully
+
+- Questions I still have about APIs
+    - How do large companies manage thousands of APIs?
+    - What's the best way to version APIs without breaking things?
+    - Will GraphQL replace REST completely?
+    - How do you secure APIs against sophisticated attacks?
+    - What's the future of API authentication?

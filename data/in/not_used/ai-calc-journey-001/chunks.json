@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_0"
+    ],
+    "text": "# Calculus Foundations\n\n- The difference between algebra and calculus\n    - In **algebra**, you work with static equations and find exact solutions\n    - In **calculus**, you deal with change, motion, and rates of change\n        - This is what differential calculus is all about\n        - How things change over time or space",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_1"
+    ],
+    "text": "- Why use calculus?\n    - When algebra can't handle continuously changing quantities\n        - ex: finding the maximum area of a fenced rectangle\n            - Can't just try every possible length - need systematic approach\n        - ex: physics problems with velocity and acceleration\n    - You can use it for literally anything involving rates of change, and calculus will find the patterns\n        - Optimization problems\n        - Motion analysis\n        - Economic modeling",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_2"
+    ],
+    "text": "- Should you always use it?\n    - If you can solve it with simple algebra that will work every time, then you should do that.\n    - If there are infinitely many possibilities to consider, then it makes sense to use calculus.\n\n- What is calculus good for?\n    - Problems involving rates of change\n    - Finding maximum and minimum values\n    - Areas under curves and between curves\n    - Understanding how quantities change together\n        - Where differential equations are flourishing in science\n        - Can model real-world phenomena",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_3"
+    ],
+    "text": "- What is calculus bad for\n    - When you need exact discrete solutions\n        - Sometimes the integrals that calculus gives are too complex for simple understanding\n    - If you can use straightforward algebra\n    - When precision is more important than approximation\n        - Solutions are sometimes limits, not exact values\n            - When they give you an answer they make an approximation\n    - When you don't have a continuous function\n        - There are numerical methods that work without calculus\n            - Will cover later",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_4"
+    ],
+    "text": "- Differential vs Integral Calculus\n    - **Differential Calculus**\n        - More about instantaneous rates of change\n        - Uses structured problems with derivatives\n            - Like finding slope at a point\n                - Can use algorithms like the power rule, product rule\n    - **Integral Calculus**\n        - Unstructured accumulation problems\n            - The data is all over the place\n            - The bounds of integration can vary\n            - Area under curves\n            - Accumulated quantities\n        - Will need definite/indefinite integrals\n    - Doesn't have to be one or the other, can sometimes use both\n        - Fundamental Theorem connects them",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_5"
+    ],
+    "text": "- What is a **derivative**?\n    - A way of measuring instantaneous rate of change\n    - An algorithm takes a function and finds its slope at any point\n        - Position, velocity, acceleration all get turned into rates\n    - Pass it through differentiation rules\n        - The process of finding the derivative is called **differentiation**\n        - Can either use basic rules or advanced techniques like implicit differentiation\n        - Will learn what patterns it thinks are best represented in the data\n            - Learns what the rate of change looks like\n    - Outputs that rate of change\n        - The outputs can be converted to meaningful interpretations\n        - Before interpretation it could be complex algebraic expressions",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_6"
+    ],
+    "text": "- Inside the derivative concept\n    - Limit definition\n        - As Δx approaches 0, [f(x+Δx) - f(x)]/Δx\n    - Instantaneous vs average rate of change\n        - Can have multiple interpretations\n            - Slope of tangent line\n            - Can have as many interpretations as you want\n    - Output\n        - Gives instantaneous rate of change or slope\n    - Notes\n        - Rate of change is a broad term, can also be called velocity, marginal cost, etc\n        - Each differentiation is usually a combination of algebraic (power rule) and/or transcendental (trig derivatives) functions",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_7"
+    ],
+    "text": "- Types of functions and their derivatives\n    - **Power rule**\n        - When you have x^n, derivative is n*x^(n-1)\n        - Have a lot of functions and their power rule derivatives\n    - **Trigonometric derivatives**\n        - When you just have sin, cos, tan functions, no power rules\n        - The algorithm figures out the patterns between trig functions\n            - Won't know sin/cos relationships but you can derive them yourself later\n    - **Chain Rule**\n        - Taking the patterns that one function has and applying it to composite functions\n        - The composite function will get a head start on differentiation\n    - Product/Quotient Rules\n        - You set rules for multiplication/division and have a function operating on them\n        - Function does operations and you give feedback to that function\n        - Function learns the product/quotient patterns",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_8"
+    ],
+    "text": "- What is differential calculus actually used for?\n    - Optimization\n        - Finding max/min values\n        - Economics\n    - Physics\n        - Velocity and acceleration\n        - Force analysis\n    - Engineering\n        - Structural analysis\n        - Electrical circuits\n    - Biology\n        - Population growth modeling\n        - Enzyme kinetics\n\n- **Limits**\n    - Foundation of all calculus\n    - Designed for understanding behavior near points\n    - Now used for convergence and continuity\n    - Concept of approaching\n        - Enables you to evaluate indeterminate forms\n- **Continuity**\n    - Related to limits\n    - Functions that don't have breaks\n    - Essential for integration",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_9"
+    ],
+    "text": "- **Integral**\n    - Result of reversing differentiation\n    - Passed into integration techniques\n    - Integration does accumulation operations on the function and accumulates the area\n    - Integration then stores that accumulated data into a new function and changes it into something a human can understand and outputs it\n\n- Inside the integral concept\n    - Antiderivative definition\n        - Reverse of derivative\n    - Definite vs indefinite integrals\n        - Can have multiple integration techniques\n            - U-substitution, integration by parts\n            - Can have as many techniques as you want\n    - Output\n        - Accumulates area or accumulated quantities\n    - Notes\n        - Accumulation is a broad term, can also be called total distance, total volume, etc\n        - Each integration is usually a combination of algebraic and transcendental functions",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "ai-calc-journey-001_block_10"
+    ],
+    "text": "- Types of integration techniques\n    - **Basic integration**\n        - When you have polynomials, derivative is straightforward\n        - Have a lot of functions and their basic antiderivatives\n    - **Advanced techniques**\n        - When you just have complex functions, no basic rules\n        - The algorithm figures out the patterns between complex functions\n            - Won't know the antiderivative but you can use numerical methods later\n    - **Numerical integration**\n        - Taking the patterns that one method has and applying it to complex integrals\n        - The complex integral will get a head start on evaluation\n    - Riemann sums\n        - You set rectangles for approximation and have a function operating on them\n        - Function does approximation and you give feedback to that function\n        - Function learns the area patterns\n\n- What is integral calculus actually used for?\n    - Area calculation\n        - Between curves\n        - Under curves\n    - Volume calculation\n        - Solids of revolution\n        - Cross-sections\n    - Work and energy\n        - Physics applications\n    - Probability\n        - Continuous distributions\n        - Expected values\n\nThis calculus journey changed how I see the world - it's not abstract, it's about understanding change. Every physical phenomenon has calculus fingerprints all over it. The more I learn, the more I realize how fundamental this stuff is to science and engineering.",
+    "type": "text"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "blockIds": [
+      "api-simple-011_block_0"
+    ],
+    "text": "# API Simple\n\n- What the heck is an API?\n    - API stands for Application Programming Interface\n    - It's basically a messenger that lets different software talk to each other\n    - Like a waiter in a restaurant - takes your order to the kitchen and brings back your food\n    - Software doesn't speak the same language, APIs translate between them",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_1"
+    ],
+    "text": "- Why should I care about APIs?\n    - Everything in tech uses APIs now\n        - Apps on your phone connect to servers via APIs\n        - Websites pull data from databases through APIs\n        - Payment systems, social media, weather apps - all use APIs\n    - If you want to build anything, you'll need to use APIs\n        - Can't build everything from scratch\n        - APIs let you leverage other people's work\n    - Makes software composable\n        - Like Lego blocks - snap different pieces together",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_2"
+    ],
+    "text": "- How does an API actually work?\n    - Client makes a request to the API\n        - \"Hey API, can you get me the weather for New York?\"\n    - API processes the request\n        - Talks to database, does calculations, whatever it needs to do\n    - API sends back a response\n        - \"Here's the weather data you asked for\"\n    - That's the basic request-response cycle\n        - Client → Request → API → Response → Client",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_3"
+    ],
+    "text": "- What does a request look like?\n    - HTTP methods tell the API what you want to do\n        - GET: \"give me some data\"\n        - POST: \"create something new\"\n        - PUT: \"update something that exists\"\n        - DELETE: \"remove something\"\n    - URLs specify what resource you want\n        - api.weather.com/current?city=newyork\n        - The endpoint is like the address\n    - Headers provide metadata\n        - Authentication tokens\n        - Content type (JSON, XML, etc.)\n        - Caching instructions\n    - Body contains the actual data (for POST/PUT)\n        - JSON object with the information to create/update",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_4"
+    ],
+    "text": "- What does a response look like?\n    - Status codes tell you what happened\n        - 200: \"Everything worked great!\"\n        - 404: \"That thing you asked for doesn't exist\"\n        - 500: \"Something broke on our end\"\n        - 401: \"You're not allowed to do that\"\n    - Headers with response metadata\n        - Content type, caching info, etc.\n    - Body with the actual data\n        - Usually JSON format these days\n        - Sometimes XML or plain text",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_5"
+    ],
+    "text": "- REST APIs - the most common type\n    - REST stands for Representational State Transfer\n    - It's a style guide for designing APIs\n    - Key principles:\n        - Stateless: Each request is independent\n        - Resources: Everything is a resource with a URL\n        - HTTP methods: Use GET, POST, PUT, DELETE properly\n        - JSON responses: Human and machine readable\n    - Why REST won:\n        - Simple and consistent\n        - Works with existing web infrastructure\n        - Easy to understand and debug",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_6"
+    ],
+    "text": "- Authentication - how do APIs know who you are?\n    - API keys: Like a password for your app\n        - Send it in headers: \"Authorization: Bearer your-api-key\"\n        - Good for server-to-server communication\n    - OAuth: More complex but user-friendly\n        - \"Login with Google/Facebook\" uses OAuth\n        - User gives permission without sharing password\n    - JWT tokens: JSON Web Tokens\n        - Contains user info and permissions\n        - Signed so you know it's legitimate\n        - Expires after a time for security",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_7"
+    ],
+    "text": "- Real-world API examples I've used\n    - Weather API\n        - GET https://api.weather.com/v1/current?city=boston\n        - Returns temperature, conditions, forecast\n        - Used this to build a weather dashboard\n    - Payment processing (Stripe API)\n        - POST to create a payment intent\n        - Webhooks notify when payment succeeds\n        - Handles all the PCI compliance for you\n    - Social media APIs\n        - Twitter API to post tweets programmatically\n        - Instagram API to get user's photos\n        - But they have strict rate limits and permissions\n    - Google Maps API\n        - Geocoding: Convert addresses to coordinates\n        - Directions: Get driving/walking routes\n        - Places: Find nearby restaurants, stores",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_8"
+    ],
+    "text": "- What are the different types of APIs?\n    - REST APIs: Most common, uses HTTP\n    - GraphQL APIs: Let you request exactly what you need\n        - Instead of multiple REST calls, one query gets everything\n        - Like SQL but for APIs\n    - SOAP APIs: Older, more complex, uses XML\n        - Still used in enterprise software\n        - Very strict about message format\n    - WebSocket APIs: Real-time communication\n        - Like chat apps, live updates\n        - Persistent connection instead of request-response",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_9"
+    ],
+    "text": "- Rate limiting - why APIs have rules\n    - APIs cost money to run\n        - Servers, databases, bandwidth\n        - Can't let one user hog all resources\n    - Prevents abuse\n        - Bots trying to break things\n        - Accidental infinite loops in code\n    - Common limits:\n        - 1000 requests per hour\n        - 10000 per day\n        - Based on your API key tier\n    - What happens when you hit the limit?\n        - 429 Too Many Requests status code\n        - Have to wait until the window resets",
+    "type": "text"
+  },
+  {
+    "blockIds": [
+      "api-simple-011_block_10"
+    ],
+    "text": "- Error handling - when things go wrong\n    - Network issues\n        - Connection timeout, DNS problems\n        - Your code needs to retry or handle gracefully\n    - API changes\n        - They update their API and break your code\n        - Versioning helps: api/v1/ vs api/v2/\n    - Rate limits (as above)\n    - Invalid requests\n        - Missing required parameters\n        - Wrong data format\n        - Read the error message in the response!\n\n- Testing APIs - how do you know they work?\n    - Postman or Insomnia: GUI tools for testing APIs\n        - Save requests, organize into collections\n        - Generate code snippets for your language\n    - curl commands in terminal\n        - curl -X GET \"https://api.example.com/users\"\n        - Great for quick testing\n    - Unit tests in your code\n        - Mock the API responses for testing\n        - Don't hit real APIs in tests (they might charge you)\n    - Documentation is crucial\n        - OpenAPI/Swagger specs\n        - Examples for every endpoint\n\n- API design best practices I've learned\n    - Use consistent naming\n        - /users for getting users\n        - /users/{id} for specific user\n        - /users/{id}/posts for user's posts\n    - Version your APIs\n        - /v1/users, /v2/users\n        - Don't break existing users\n    - Provide clear error messages\n        - Not just \"Error 500\" but \"Database connection failed\"\n    - Document everything\n        - Parameters, response formats, examples\n        - Authentication requirements\n    - Use appropriate HTTP status codes\n        - 200 for success, 201 for created, 204 for no content\n\n- Building your own APIs\n    - Choose a framework\n        - Express.js for Node.js\n        - FastAPI for Python\n        - Spring Boot for Java\n    - Design the endpoints first\n        - What resources do you expose?\n        - What operations make sense?\n    - Implement authentication\n        - Don't roll your own crypto\n        - Use established libraries\n    - Add logging and monitoring\n        - Know when things break\n        - Track usage patterns\n    - Write tests\n        - Unit tests for logic\n        - Integration tests for full requests\n\n- Common API mistakes I've made\n    - Not handling errors properly\n        - Code crashed when API returned unexpected format\n        - Should validate responses\n    - Ignoring rate limits\n        - Got banned from an API for spamming requests\n        - Now I always check limits and add delays\n    - Not reading documentation carefully\n        - Assumed parameters worked one way, actually different\n        - RTFM (Read The Fine Manual)\n    - Storing API keys in code\n        - Pushed to GitHub by accident\n        - Someone else used up my free quota\n        - Use environment variables!\n\n- The future of APIs\n    - GraphQL gaining popularity\n        - More flexible than REST\n        - Client specifies exactly what data it needs\n    - Real-time APIs with WebSockets\n        - For live dashboards, chat, gaming\n    - AI-powered APIs\n        - Natural language interfaces\n        - Auto-generated API documentation\n    - API marketplaces\n        - Buy/sell API access\n        - Like AWS Marketplace but for APIs\n\n- My thoughts on APIs\n    - They're the plumbing of the internet\n    - Invisible but essential\n    - Learning APIs opened up so many possibilities\n    - Start with simple GET requests, build up from there\n    - Documentation is your best friend\n    - Always handle errors gracefully\n\n- Questions I still have about APIs\n    - How do large companies manage thousands of APIs?\n    - What's the best way to version APIs without breaking things?\n    - Will GraphQL replace REST completely?\n    - How do you secure APIs against sophisticated attacks?\n    - What's the future of API authentication?",
+    "type": "text"
+  }
+]

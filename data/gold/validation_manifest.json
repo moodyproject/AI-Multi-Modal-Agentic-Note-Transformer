@@ -1,0 +1,31 @@
+{
+  "modes": {
+    "technical": [
+      {
+        "note_id": "intro-to-ai-workflows",
+        "title": "AI Workflows",
+        "path": "gold/technical/intro-to-ai-workflows.md",
+        "coverage_score": 95,
+        "word_count": 800
+      }
+    ],
+    "explainer": [
+      {
+        "note_id": "intro-to-ai-workflows",
+        "title": "What Are AI Workflows?",
+        "path": "gold/explainer/intro-to-ai-workflows.md",
+        "coverage_score": 90,
+        "word_count": 850
+      }
+    ],
+    "blog": [
+      {
+        "note_id": "intro-to-ai-workflows",
+        "title": "The Moment I Understood AI Workflows",
+        "path": "gold/blog/intro-to-ai-workflows.md",
+        "coverage_score": 80,
+        "word_count": 750
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+[
+    {
+      "mode": "technical",
+      "note_id": "intro-to-ai-workflows",
+      "title": "AI Workflows",
+      "reason_selected": "Comprehensive technical documentation of AI workflow architecture, includes implementation details, diagrams, and code examples.",
+      "metrics": {
+        "coverage_score": 95.0,
+        "format_valid": true,
+        "word_count": 800
+      },
+      "path": "gold/technical/intro-to-ai-workflows.md"
+    }
+  ]
+  
